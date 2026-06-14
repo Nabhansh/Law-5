@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #f8fafc;
+  --color-navy-dark: #f1f5f9;
+  --color-navy-mid: #ffffff;
+  --color-navy-light: #e2e8f0;
+  --color-gold: #2563eb;
+  --color-gold-light: #3b82f6;
+  --color-cream: #334155;
+  --color-parchment: #0f172a;
+  --color-muted: #64748b;
+  --font-display: "Outfit", "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .text-gold { color: #2563eb !important; }
+  .bg-gold { background-color: #2563eb !important; }
+  .text-cream { color: #334155 !important; }
+  .text-parchment { color: #0f172a !important; }
+  .text-muted { color: #64748b !important; }
+  
+  .font-display { font-family: 'Outfit', sans-serif !important; }
+  .font-mono { font-family: 'Space Mono', monospace !important; }
+  .gold-rule { width: 60px; height: 1.5px; background: #2563eb !important; }
+  
+  .bg-navy { background-color: #f8fafc !important; }
+  .bg-navy-mid { background-color: #ffffff !important; }
+  .bg-navy-dark { background-color: #f1f5f9 !important; }
+  .bg-navy-light { background-color: #cbd5e1 !important; }
+}
+
+/* Form Controls - Premium Input Styling of Professional Polish */
+input, select, textarea, .form-input {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+  padding: 0.8rem 1rem;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  border-radius: 0.5rem !important;
+  transition: border-color 0.2s, box-shadow 0.2s !important;
+  width: 100% !important;
+}
+input:focus, select:focus, textarea:focus, .form-input:focus {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+}
+select option { background: #ffffff !important; color: #0f172a !important; }
+input::placeholder, textarea::placeholder { color: #94a3b8 !important; }
+
+.form-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+/* Typography elements */
+.eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #2563eb;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+.section-heading {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+.section-pad {
+  padding: 6.5rem 0;
+}
+
+/* Practice Tag utility mapping */
+.practice-tag {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  background-color: #f1f5f9;
+  color: #1d4ed8;
+  border: 1px solid #e2e8f0;
+  display: inline-block;
+}
+
+/* Button overrides */
+.btn-primary {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.85rem 1.75rem;
+  transition: all 0.2s ease-in-out;
+  border-radius: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background-color: #1d4ed8 !important;
+}
+.btn-outline {
+  border: 1px solid #cbd5e1 !important;
+  background-color: #ffffff !important;
+  color: #334155 !important;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.85rem 1.75rem;
+  transition: all 0.2s ease-in-out;
+  border-radius: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.btn-outline:hover {
+  background-color: #f8fafc !important;
+  border-color: #94a3b8 !important;
+}
+
+/* Ensure borders look clean and slate-colored under light theme */
+[class*="border-gold/"], [class*="border-gold"] {
+  border-color: rgba(37, 99, 235, 0.12) !important;
+}
+[class*="hover:border-gold"] {
+  border-color: rgba(37, 99, 235, 0.3) !important;
+}
+
+/* Style scales watermark inside Hero section to modern sky blue-grey instead of dark gold */
+svg [fill="#C9A96E"], svg [fill="none"][stroke="#C9A96E"] {
+  fill: #2563eb !important;
+}
+svg [stroke="#C9A96E"] {
+  stroke: #2563eb !important;
+}
+rect[fill="#C9A96E"], circle[fill="#C9A96E"] {
+  fill: #2563eb !important;
+}
+
+/* High Contrast Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f8fafc; }
+::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 3px; }

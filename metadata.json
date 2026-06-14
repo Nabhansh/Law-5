@@ -1,0 +1,6 @@
+{
+  "name": "LegalEdge Law Firm",
+  "description": "Premium, production-ready full-stack website for a legal practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
